@@ -2,8 +2,7 @@
 
 ## Overview
 
-This repository contains the implementation of the Temporal Locality Decoupling framework 
-for diagnosing the role of chronological adjacency in long-term time series forecasting (LTSF).
+This is the official repo for "The Locality Illusion in Long-Term Time Series Forecasting".
 
 ## Structure
 
